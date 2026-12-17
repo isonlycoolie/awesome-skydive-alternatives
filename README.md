@@ -55,6 +55,7 @@ Within 48 hours, dozens of open-source alternatives appeared. This page lists an
 | <img src="https://raw.githubusercontent.com/Rikinshah787/open-skydive/main/docs/hero.png" width="72" alt="open-skydive (Rust) logo"><br>[open-skydive (Rust)](https://github.com/Rikinshah787/open-skydive) | 23 | macOS 12.3+ | Gemini Live, OpenAI Realtime, Ollama, Claude, Qwen-VL, Hermes | Yes, with Ollama | Build with Cargo | 42 ms on-device reflexes (developer claim), skills + MCP | Rust speed + skills/MCP |
 | <img src="https://raw.githubusercontent.com/Nexting-ai/open-skydive/main/docs/openskydive.png" width="72" alt="OpenSkydive (Nexting) logo"><br>[OpenSkydive (Nexting)](https://github.com/Nexting-ai/open-skydive) | 22 | macOS 14+ | Harness for Codex / Claude Code; MCP/ACP agents | On-device speech + OCR | Build from source (Swift) | Preview/approve clicks, interrupt | Bring your own agent |
 | <img src="https://raw.githubusercontent.com/UllrAI/OpenSkydive/main/docs/assets/openskydive.webp" width="72" alt="OpenSkydive (UllrAI) logo"><br>[OpenSkydive (UllrAI)](https://github.com/UllrAI/OpenSkydive) | 13 | macOS 14+ Apple Silicon | OpenRouter; on-device speech | Browser demo fully offline | Mac preview (ad-hoc signed, not notarized) | Exclude apps from capture, guidance without clicking | Try it in the browser first |
+| [starfall](https://github.com/isonlycoolie/starfall) | 0 | Windows 11, macOS 13+ (Apple Silicon) | Claude plan through Claude Code, ChatGPT plan through Codex, API key, Ollama, LM Studio | Speech is always on-device; the model is local with Ollama or LM Studio | Windows and Mac downloads (not signed yet) | Asks before paying, and before sending or deleting anything not asked for; Esc stops it; waits while you move the mouse | Controls read as text (UI Automation, Accessibility API) instead of a screenshot at every step |
 
 ## Screenshots & demos
 
@@ -207,6 +208,7 @@ Every repository found under the [`skydive-alternative`](https://github.com/topi
 | [duggal1/Flash](https://github.com/duggal1/Flash) | 0 | — | The world's smallest, most accurate, and most capable Skydive alternative. Built for real professional work by someone frustrated with half-baked Skydive clones |
 | [priyanshusaini105/paraglide](https://github.com/priyanshusaini105/paraglide) | 0 | Rust | Open-source OpenAI Skydive alternative for Linux and Windows: talk, and your computer does it. Voice computer-use agent in Rust, local Whisper speech-to-text. |
 | [cianmag/scubadive](https://github.com/cianmag/scubadive) | 0 | — | Ultra-lightweight (~150 MB RAM), voice-first Windows OS orchestrator and open-source Skydive alternative. Sub-150ms streaming voice, pure-vision GUI clicking, and silent backgro… |
+| [isonlycoolie/starfall](https://github.com/isonlycoolie/starfall) | 0 | Rust | The open source alternative to OpenAI's Skydive. Your AI operates the apps on Windows and Mac by voice or text, with the Claude or ChatGPT plan you already have. |
 
 ## Related: clients, companions & lists
 
